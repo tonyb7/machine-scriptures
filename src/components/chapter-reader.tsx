@@ -119,32 +119,15 @@ export function ChapterReader({
         </header>
 
         {hasTranslation ? (
-          <div className="font-serif text-[1.32rem] leading-[2.08] text-[#3c3f42] sm:text-[1.42rem] sm:leading-[2.12]">
+          <div className="space-y-5 font-serif text-[1.25rem] leading-[1.85] text-[#3c3f42] sm:text-[1.34rem] sm:leading-[1.9]">
             {chapter.verses.map((verse) => {
               const text = verse.machineText?.trim();
 
-              if (!text) {
-                return (
-                  <span key={verse.verse} className="text-slate-400">
-                    <sup className="mx-1 font-sans text-[0.68rem] font-semibold text-signal/70">{verse.verse}</sup>
-                    <span className="italic">Translation pending.</span>{" "}
-                  </span>
-                );
-              }
-
               return (
-                <span key={verse.verse}>
-                  {verse.verse === 1 ? (
-                    <span className="float-left mr-4 mt-2 font-sans text-6xl font-semibold leading-[0.78] text-ink sm:text-7xl">
-                      1
-                    </span>
-                  ) : (
-                    <sup className="mx-1 font-sans text-[0.68rem] font-semibold text-signal/80">
-                      {verse.verse}
-                    </sup>
-                  )}
-                  {text}{" "}
-                </span>
+                <p key={verse.verse} className={text ? undefined : "text-slate-400"}>
+                  <sup className="mr-2 font-sans text-[0.68rem] font-semibold text-signal/80">{verse.verse}</sup>
+                  {text ?? <span className="italic">Translation pending.</span>}
+                </p>
               );
             })}
           </div>
