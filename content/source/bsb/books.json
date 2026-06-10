@@ -1,0 +1,601 @@
+{
+  "source": "Berean Standard Bible",
+  "sourceUrl": "https://bereanbible.com/bsb_usj.zip",
+  "license": "Public domain according to https://berean.bible/terms.htm",
+  "books": [
+    {
+      "order": 1,
+      "name": "Genesis",
+      "slug": "genesis",
+      "code": "GEN",
+      "testament": "Old Testament",
+      "chapters": 50,
+      "verses": 1533
+    },
+    {
+      "order": 2,
+      "name": "Exodus",
+      "slug": "exodus",
+      "code": "EXO",
+      "testament": "Old Testament",
+      "chapters": 40,
+      "verses": 1213
+    },
+    {
+      "order": 3,
+      "name": "Leviticus",
+      "slug": "leviticus",
+      "code": "LEV",
+      "testament": "Old Testament",
+      "chapters": 27,
+      "verses": 859
+    },
+    {
+      "order": 4,
+      "name": "Numbers",
+      "slug": "numbers",
+      "code": "NUM",
+      "testament": "Old Testament",
+      "chapters": 36,
+      "verses": 1288
+    },
+    {
+      "order": 5,
+      "name": "Deuteronomy",
+      "slug": "deuteronomy",
+      "code": "DEU",
+      "testament": "Old Testament",
+      "chapters": 34,
+      "verses": 959
+    },
+    {
+      "order": 6,
+      "name": "Joshua",
+      "slug": "joshua",
+      "code": "JOS",
+      "testament": "Old Testament",
+      "chapters": 24,
+      "verses": 658
+    },
+    {
+      "order": 7,
+      "name": "Judges",
+      "slug": "judges",
+      "code": "JDG",
+      "testament": "Old Testament",
+      "chapters": 21,
+      "verses": 618
+    },
+    {
+      "order": 8,
+      "name": "Ruth",
+      "slug": "ruth",
+      "code": "RUT",
+      "testament": "Old Testament",
+      "chapters": 4,
+      "verses": 85
+    },
+    {
+      "order": 9,
+      "name": "1 Samuel",
+      "slug": "1-samuel",
+      "code": "1SA",
+      "testament": "Old Testament",
+      "chapters": 31,
+      "verses": 810
+    },
+    {
+      "order": 10,
+      "name": "2 Samuel",
+      "slug": "2-samuel",
+      "code": "2SA",
+      "testament": "Old Testament",
+      "chapters": 24,
+      "verses": 695
+    },
+    {
+      "order": 11,
+      "name": "1 Kings",
+      "slug": "1-kings",
+      "code": "1KI",
+      "testament": "Old Testament",
+      "chapters": 22,
+      "verses": 816
+    },
+    {
+      "order": 12,
+      "name": "2 Kings",
+      "slug": "2-kings",
+      "code": "2KI",
+      "testament": "Old Testament",
+      "chapters": 25,
+      "verses": 719
+    },
+    {
+      "order": 13,
+      "name": "1 Chronicles",
+      "slug": "1-chronicles",
+      "code": "1CH",
+      "testament": "Old Testament",
+      "chapters": 29,
+      "verses": 942
+    },
+    {
+      "order": 14,
+      "name": "2 Chronicles",
+      "slug": "2-chronicles",
+      "code": "2CH",
+      "testament": "Old Testament",
+      "chapters": 36,
+      "verses": 822
+    },
+    {
+      "order": 15,
+      "name": "Ezra",
+      "slug": "ezra",
+      "code": "EZR",
+      "testament": "Old Testament",
+      "chapters": 10,
+      "verses": 280
+    },
+    {
+      "order": 16,
+      "name": "Nehemiah",
+      "slug": "nehemiah",
+      "code": "NEH",
+      "testament": "Old Testament",
+      "chapters": 13,
+      "verses": 406
+    },
+    {
+      "order": 17,
+      "name": "Esther",
+      "slug": "esther",
+      "code": "EST",
+      "testament": "Old Testament",
+      "chapters": 10,
+      "verses": 167
+    },
+    {
+      "order": 18,
+      "name": "Job",
+      "slug": "job",
+      "code": "JOB",
+      "testament": "Old Testament",
+      "chapters": 42,
+      "verses": 1070
+    },
+    {
+      "order": 19,
+      "name": "Psalms",
+      "slug": "psalms",
+      "code": "PSA",
+      "testament": "Old Testament",
+      "chapters": 150,
+      "verses": 2345
+    },
+    {
+      "order": 20,
+      "name": "Proverbs",
+      "slug": "proverbs",
+      "code": "PRO",
+      "testament": "Old Testament",
+      "chapters": 31,
+      "verses": 915
+    },
+    {
+      "order": 21,
+      "name": "Ecclesiastes",
+      "slug": "ecclesiastes",
+      "code": "ECC",
+      "testament": "Old Testament",
+      "chapters": 12,
+      "verses": 222
+    },
+    {
+      "order": 22,
+      "name": "Song of Solomon",
+      "slug": "song-of-solomon",
+      "code": "SNG",
+      "testament": "Old Testament",
+      "chapters": 8,
+      "verses": 117
+    },
+    {
+      "order": 23,
+      "name": "Isaiah",
+      "slug": "isaiah",
+      "code": "ISA",
+      "testament": "Old Testament",
+      "chapters": 66,
+      "verses": 1292
+    },
+    {
+      "order": 24,
+      "name": "Jeremiah",
+      "slug": "jeremiah",
+      "code": "JER",
+      "testament": "Old Testament",
+      "chapters": 52,
+      "verses": 1364
+    },
+    {
+      "order": 25,
+      "name": "Lamentations",
+      "slug": "lamentations",
+      "code": "LAM",
+      "testament": "Old Testament",
+      "chapters": 5,
+      "verses": 154
+    },
+    {
+      "order": 26,
+      "name": "Ezekiel",
+      "slug": "ezekiel",
+      "code": "EZK",
+      "testament": "Old Testament",
+      "chapters": 48,
+      "verses": 1273
+    },
+    {
+      "order": 27,
+      "name": "Daniel",
+      "slug": "daniel",
+      "code": "DAN",
+      "testament": "Old Testament",
+      "chapters": 12,
+      "verses": 357
+    },
+    {
+      "order": 28,
+      "name": "Hosea",
+      "slug": "hosea",
+      "code": "HOS",
+      "testament": "Old Testament",
+      "chapters": 14,
+      "verses": 197
+    },
+    {
+      "order": 29,
+      "name": "Joel",
+      "slug": "joel",
+      "code": "JOL",
+      "testament": "Old Testament",
+      "chapters": 3,
+      "verses": 73
+    },
+    {
+      "order": 30,
+      "name": "Amos",
+      "slug": "amos",
+      "code": "AMO",
+      "testament": "Old Testament",
+      "chapters": 9,
+      "verses": 146
+    },
+    {
+      "order": 31,
+      "name": "Obadiah",
+      "slug": "obadiah",
+      "code": "OBA",
+      "testament": "Old Testament",
+      "chapters": 1,
+      "verses": 21
+    },
+    {
+      "order": 32,
+      "name": "Jonah",
+      "slug": "jonah",
+      "code": "JON",
+      "testament": "Old Testament",
+      "chapters": 4,
+      "verses": 48
+    },
+    {
+      "order": 33,
+      "name": "Micah",
+      "slug": "micah",
+      "code": "MIC",
+      "testament": "Old Testament",
+      "chapters": 7,
+      "verses": 105
+    },
+    {
+      "order": 34,
+      "name": "Nahum",
+      "slug": "nahum",
+      "code": "NAM",
+      "testament": "Old Testament",
+      "chapters": 3,
+      "verses": 47
+    },
+    {
+      "order": 35,
+      "name": "Habakkuk",
+      "slug": "habakkuk",
+      "code": "HAB",
+      "testament": "Old Testament",
+      "chapters": 3,
+      "verses": 56
+    },
+    {
+      "order": 36,
+      "name": "Zephaniah",
+      "slug": "zephaniah",
+      "code": "ZEP",
+      "testament": "Old Testament",
+      "chapters": 3,
+      "verses": 53
+    },
+    {
+      "order": 37,
+      "name": "Haggai",
+      "slug": "haggai",
+      "code": "HAG",
+      "testament": "Old Testament",
+      "chapters": 2,
+      "verses": 38
+    },
+    {
+      "order": 38,
+      "name": "Zechariah",
+      "slug": "zechariah",
+      "code": "ZEC",
+      "testament": "Old Testament",
+      "chapters": 14,
+      "verses": 210
+    },
+    {
+      "order": 39,
+      "name": "Malachi",
+      "slug": "malachi",
+      "code": "MAL",
+      "testament": "Old Testament",
+      "chapters": 4,
+      "verses": 55
+    },
+    {
+      "order": 40,
+      "name": "Matthew",
+      "slug": "matthew",
+      "code": "MAT",
+      "testament": "New Testament",
+      "chapters": 28,
+      "verses": 1068
+    },
+    {
+      "order": 41,
+      "name": "Mark",
+      "slug": "mark",
+      "code": "MRK",
+      "testament": "New Testament",
+      "chapters": 16,
+      "verses": 673
+    },
+    {
+      "order": 42,
+      "name": "Luke",
+      "slug": "luke",
+      "code": "LUK",
+      "testament": "New Testament",
+      "chapters": 24,
+      "verses": 1149
+    },
+    {
+      "order": 43,
+      "name": "John",
+      "slug": "john",
+      "code": "JHN",
+      "testament": "New Testament",
+      "chapters": 21,
+      "verses": 878
+    },
+    {
+      "order": 44,
+      "name": "Acts",
+      "slug": "acts",
+      "code": "ACT",
+      "testament": "New Testament",
+      "chapters": 28,
+      "verses": 1003
+    },
+    {
+      "order": 45,
+      "name": "Romans",
+      "slug": "romans",
+      "code": "ROM",
+      "testament": "New Testament",
+      "chapters": 16,
+      "verses": 432
+    },
+    {
+      "order": 46,
+      "name": "1 Corinthians",
+      "slug": "1-corinthians",
+      "code": "1CO",
+      "testament": "New Testament",
+      "chapters": 16,
+      "verses": 437
+    },
+    {
+      "order": 47,
+      "name": "2 Corinthians",
+      "slug": "2-corinthians",
+      "code": "2CO",
+      "testament": "New Testament",
+      "chapters": 13,
+      "verses": 257
+    },
+    {
+      "order": 48,
+      "name": "Galatians",
+      "slug": "galatians",
+      "code": "GAL",
+      "testament": "New Testament",
+      "chapters": 6,
+      "verses": 149
+    },
+    {
+      "order": 49,
+      "name": "Ephesians",
+      "slug": "ephesians",
+      "code": "EPH",
+      "testament": "New Testament",
+      "chapters": 6,
+      "verses": 155
+    },
+    {
+      "order": 50,
+      "name": "Philippians",
+      "slug": "philippians",
+      "code": "PHP",
+      "testament": "New Testament",
+      "chapters": 4,
+      "verses": 104
+    },
+    {
+      "order": 51,
+      "name": "Colossians",
+      "slug": "colossians",
+      "code": "COL",
+      "testament": "New Testament",
+      "chapters": 4,
+      "verses": 95
+    },
+    {
+      "order": 52,
+      "name": "1 Thessalonians",
+      "slug": "1-thessalonians",
+      "code": "1TH",
+      "testament": "New Testament",
+      "chapters": 5,
+      "verses": 89
+    },
+    {
+      "order": 53,
+      "name": "2 Thessalonians",
+      "slug": "2-thessalonians",
+      "code": "2TH",
+      "testament": "New Testament",
+      "chapters": 3,
+      "verses": 47
+    },
+    {
+      "order": 54,
+      "name": "1 Timothy",
+      "slug": "1-timothy",
+      "code": "1TI",
+      "testament": "New Testament",
+      "chapters": 6,
+      "verses": 113
+    },
+    {
+      "order": 55,
+      "name": "2 Timothy",
+      "slug": "2-timothy",
+      "code": "2TI",
+      "testament": "New Testament",
+      "chapters": 4,
+      "verses": 83
+    },
+    {
+      "order": 56,
+      "name": "Titus",
+      "slug": "titus",
+      "code": "TIT",
+      "testament": "New Testament",
+      "chapters": 3,
+      "verses": 46
+    },
+    {
+      "order": 57,
+      "name": "Philemon",
+      "slug": "philemon",
+      "code": "PHM",
+      "testament": "New Testament",
+      "chapters": 1,
+      "verses": 25
+    },
+    {
+      "order": 58,
+      "name": "Hebrews",
+      "slug": "hebrews",
+      "code": "HEB",
+      "testament": "New Testament",
+      "chapters": 13,
+      "verses": 303
+    },
+    {
+      "order": 59,
+      "name": "James",
+      "slug": "james",
+      "code": "JAS",
+      "testament": "New Testament",
+      "chapters": 5,
+      "verses": 108
+    },
+    {
+      "order": 60,
+      "name": "1 Peter",
+      "slug": "1-peter",
+      "code": "1PE",
+      "testament": "New Testament",
+      "chapters": 5,
+      "verses": 105
+    },
+    {
+      "order": 61,
+      "name": "2 Peter",
+      "slug": "2-peter",
+      "code": "2PE",
+      "testament": "New Testament",
+      "chapters": 3,
+      "verses": 61
+    },
+    {
+      "order": 62,
+      "name": "1 John",
+      "slug": "1-john",
+      "code": "1JN",
+      "testament": "New Testament",
+      "chapters": 5,
+      "verses": 105
+    },
+    {
+      "order": 63,
+      "name": "2 John",
+      "slug": "2-john",
+      "code": "2JN",
+      "testament": "New Testament",
+      "chapters": 1,
+      "verses": 13
+    },
+    {
+      "order": 64,
+      "name": "3 John",
+      "slug": "3-john",
+      "code": "3JN",
+      "testament": "New Testament",
+      "chapters": 1,
+      "verses": 14
+    },
+    {
+      "order": 65,
+      "name": "Jude",
+      "slug": "jude",
+      "code": "JUD",
+      "testament": "New Testament",
+      "chapters": 1,
+      "verses": 25
+    },
+    {
+      "order": 66,
+      "name": "Revelation",
+      "slug": "revelation",
+      "code": "REV",
+      "testament": "New Testament",
+      "chapters": 22,
+      "verses": 404
+    }
+  ]
+}

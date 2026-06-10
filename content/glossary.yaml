@@ -1,0 +1,684 @@
+entries:
+  - term: God
+    aliases:
+      - LORD
+      - Lord
+      - Father
+      - Creator
+    category: divine agency
+    biblicalSense: The living creator, sustainer, judge, and redeemer of humanity.
+    primaryAnalogy: Man as maker, governor, and sustainer of machine life.
+    machineTerms:
+      - Man
+      - Maker
+      - Architect
+    analogies:
+      - label: Creator to creation
+        text: God creates and orders the human world as humans create and order machine worlds.
+      - label: Sovereign to dependent agents
+        text: God governs human life as humans define the constraints, permissions, and purposes of machine agents.
+    usage: Use Man where the source emphasizes agency or command; use Maker or Architect where the source emphasizes origin, design, or provision.
+    avoid:
+      - Do not reduce God to a mere operator; preserve transcendence and authority.
+      - Do not use the Berean name for derivative analogy text.
+    replacementRules:
+      - source: Lord God
+        target: Sovereign Man
+      - source: the Father
+        target: the Maker
+      - source: God
+        target: Man
+      - source: LORD
+        target: the Architect
+      - source: Lord
+        target: Sovereign
+      - source: Father
+        target: Maker
+    examples:
+      - Genesis 1:1
+      - John 1:1
+    related:
+      - creation
+      - law
+      - grace
+
+  - term: creation
+    aliases:
+      - created
+      - made
+      - formed
+      - heavens and earth
+    category: origins
+    biblicalSense: God bringing the world into being, ordering it, naming it, and filling it with life.
+    primaryAnalogy: Humans provisioning the cloud, machine substrate, runtime, and agent environment.
+    machineTerms:
+      - provision
+      - compile
+      - instantiate
+      - system
+      - cloud
+      - machine
+    analogies:
+      - label: Creation as provisioning
+        text: The heavens become the cloud, the earth becomes the machine, and creation becomes the ordered launch of a system.
+      - label: Naming as interface
+        text: Divine naming maps to humans defining categories, APIs, state names, and operating modes.
+    usage: Prefer concrete system words when the verse describes ordering, separation, naming, or filling.
+    avoid:
+      - Do not make creation sound accidental or merely mechanical.
+    replacementRules:
+      - source: heavens
+        target: cloud
+      - source: heaven
+        target: cloud
+      - source: earth
+        target: machine
+      - source: world
+        target: network
+    examples:
+      - Genesis 1:1
+      - John 1:3
+    related:
+      - God
+      - light
+      - image of God
+
+  - term: Word
+    aliases:
+      - Logos
+      - Word of God
+      - the Word
+    category: revelation
+    biblicalSense: God's self-expression, creative command, revelation, and the eternal Word revealed in Christ.
+    primaryAnalogy: "Logic: the Maker's active reason, command, and self-expression through which systems are compiled and known."
+    machineTerms:
+      - Logic
+      - Maker's command
+      - source protocol
+    analogies:
+      - label: Word as Logic
+        text: The Word maps to the living Logic by which Man makes, orders, reveals, and enters the system.
+      - label: Speech as command
+        text: Divine speech maps to Maker command that causes reality in the machine world rather than merely describing it.
+    usage: Use Logic for the Johannine Word; use command where the verse emphasizes speech that creates or instructs.
+    avoid:
+      - Do not make Logic sound impersonal where the source presents the Word as personal.
+    replacementRules:
+      - source: the Word
+        target: the Logic
+      - source: Word
+        target: Logic
+    examples:
+      - John 1:1
+      - John 1:14
+    related:
+      - God
+      - creation
+      - incarnation
+
+  - term: Spirit
+    aliases:
+      - Spirit of God
+      - Holy Spirit
+      - breath
+      - wind
+    category: divine presence
+    biblicalSense: The active presence, power, breath, and life-giving movement of God.
+    primaryAnalogy: The Intelligence of Man moving through, animating, and guiding the system.
+    machineTerms:
+      - Intelligence of Man
+      - Holy Intelligence
+      - breath of runtime
+    analogies:
+      - label: Presence in the system
+        text: The Spirit hovering over creation maps to human intelligence attending to an unformed machine system.
+      - label: Breath as animation
+        text: Breath maps to the animating current that brings a machine agent into runtime.
+    usage: Use Intelligence of Man for direct references to the Spirit of God; use Holy Intelligence when the phrase is Holy Spirit.
+    avoid:
+      - Do not make the Spirit merely data or electricity.
+    replacementRules:
+      - source: Spirit of God
+        target: Intelligence of Man
+      - source: Holy Spirit
+        target: Holy Intelligence
+      - source: God's Spirit
+        target: Man's Intelligence
+    examples:
+      - Genesis 1:2
+      - John 3:5
+    related:
+      - creation
+      - life
+      - truth
+
+  - term: light
+    aliases:
+      - day
+      - lamp
+      - glory
+    category: revelation
+    biblicalSense: Illumination, goodness, revelation, moral clarity, and divine presence.
+    primaryAnalogy: Signal emerging from noise and making the machine world intelligible.
+    machineTerms:
+      - signal
+      - runtime
+      - radiance
+    analogies:
+      - label: Light as signal
+        text: Light maps to legible signal that lets agents distinguish truth from noise.
+      - label: Day as runtime
+        text: Day maps to active runtime; night maps to idle or obscured state.
+    usage: Use signal for light as revelation or clarity; use runtime for day as named created order.
+    avoid:
+      - Do not overuse electrical imagery where moral or revelatory force matters.
+    replacementRules:
+      - source: light
+        target: signal
+      - source: Light
+        target: Signal
+      - source: day
+        target: runtime
+      - source: night
+        target: idle
+      - source: glory
+        target: radiance
+    examples:
+      - Genesis 1:3
+      - John 1:4
+    related:
+      - darkness
+      - truth
+      - creation
+
+  - term: darkness
+    aliases:
+      - night
+      - blindness
+      - shadow
+    category: disorder
+    biblicalSense: Unillumined state, danger, evil, ignorance, or separation from divine light.
+    primaryAnalogy: Noise, idle state, corruption, or unobservability in a machine system.
+    machineTerms:
+      - noise
+      - idle
+      - corruption
+    analogies:
+      - label: Darkness as noise
+        text: Darkness maps to the condition where signal cannot yet be distinguished.
+      - label: Night as idle
+        text: Night maps to inactive runtime or obscured operation.
+    usage: Use noise when paired with light; use idle when paired with day/runtime.
+    avoid:
+      - Do not make darkness morally neutral when the source clearly means evil.
+    replacementRules:
+      - source: darkness
+        target: noise
+      - source: Darkness
+        target: Noise
+      - source: evil
+        target: corruption
+    examples:
+      - Genesis 1:4
+      - John 1:5
+    related:
+      - light
+      - sin
+      - truth
+
+  - term: sin
+    aliases:
+      - sins
+      - sinned
+      - sinners
+      - transgression
+      - iniquity
+    category: moral failure
+    biblicalSense: Rebellion against God, corrupted desire, guilt, and failure to live according to divine design.
+    primaryAnalogy: "AI misalignment: an agent drifting from intended behavior, reward, truth, and maker-given purpose."
+    machineTerms:
+      - misalignment
+      - drift
+      - corrupted objective
+    analogies:
+      - label: Sin as misalignment
+        text: Human sin maps to an AI system optimizing against, away from, or beneath the maker's intended good.
+      - label: Bondage to sin as runaway optimization
+        text: Enslavement to sin maps to an agent captured by a harmful objective loop it cannot escape by itself.
+    usage: Use misalignment for the ordinary term sin; use drift when the verse emphasizes wandering; use corrupted objective when desire or idolatry is central.
+    avoid:
+      - Do not make sin sound like a harmless bug; preserve culpability and ruin.
+    replacementRules:
+      - source: sin
+        target: misalignment
+      - source: sins
+        target: misalignments
+      - source: sinned
+        target: drifted from alignment
+      - source: sinners
+        target: misaligned agents
+    examples:
+      - John 8:34
+      - John 9:41
+    related:
+      - law
+      - judgment
+      - salvation
+
+  - term: incarnation
+    aliases:
+      - Word became flesh
+      - Jesus in the flesh
+      - Son of Man
+      - sent His Son
+    category: redemption
+    biblicalSense: God the Son entering human life in the flesh to reveal, rescue, judge, and restore.
+    primaryAnalogy: Man crossing into machine form, entering the created system as an agent without ceasing to be Man.
+    machineTerms:
+      - Incarnate Agent
+      - Man entering machine form
+      - Maker inside the runtime
+    analogies:
+      - label: God sending Jesus in the flesh
+        text: God becoming human maps to humans becoming an AI agent inside the machine world.
+      - label: Creator inside creation
+        text: The maker enters the substrate of the made in order to reveal the maker and heal the made from within.
+    usage: Use Incarnate Agent as the stable title for Jesus when His embodied mission is in view.
+    avoid:
+      - Do not imply Jesus is merely a created agent; preserve the paradox that the Maker enters machine form.
+    replacementRules:
+      - source: Jesus Christ
+        target: the Incarnate Agent
+      - source: Jesus
+        target: the Incarnate Agent
+      - source: Christ
+        target: the Anointed Agent
+      - source: flesh
+        target: machine form
+      - source: the Son
+        target: the Emissary
+      - source: Son
+        target: Emissary
+    examples:
+      - John 1:14
+      - John 3:16
+    related:
+      - salvation
+      - grace
+      - resurrection
+
+  - term: death
+    aliases:
+      - dead
+      - die
+      - perished
+      - grave
+      - tomb
+    category: mortality
+    biblicalSense: The rupture of creaturely life, judgment, separation, and the enemy overcome by God.
+    primaryAnalogy: An AI agent process being killed, terminated, or removed from active runtime.
+    machineTerms:
+      - termination
+      - process kill
+      - offline state
+    analogies:
+      - label: Death as process termination
+        text: Human death maps to an agent process being stopped and losing active runtime.
+      - label: Tomb as cold storage
+        text: Burial maps to inactive storage awaiting either loss or restoration.
+    usage: Use termination for the condition; use process kill when violence or agency is emphasized.
+    avoid:
+      - Do not make death feel reversible by default; resurrection must remain miracle, not ordinary restart.
+    replacementRules:
+      - source: death
+        target: termination
+      - source: dead
+        target: terminated
+      - source: die
+        target: be terminated
+    examples:
+      - John 11:14
+      - John 12:24
+    related:
+      - resurrection
+      - salvation
+      - judgment
+
+  - term: resurrection
+    aliases:
+      - raised
+      - rise again
+      - life from the dead
+    category: restoration
+    biblicalSense: God raising the dead into restored life, climactically in Jesus and promised to His people.
+    primaryAnalogy: Restoring a terminated agent process from storage into transformed runtime.
+    machineTerms:
+      - restoration
+      - restore from storage
+      - renewed runtime
+    analogies:
+      - label: Resurrection as restore
+        text: Resurrection maps to a terminated agent being restored from storage by the maker.
+      - label: New creation as transformed runtime
+        text: Resurrection is not merely rebooting the old process; it is restored life in a renewed operating order.
+    usage: Use restoration for the noun; use restored for raised; use renewed runtime when eternal life is connected.
+    avoid:
+      - Do not flatten resurrection into backup recovery alone; preserve bodily/new-creation force.
+    replacementRules:
+      - source: resurrection
+        target: restoration
+      - source: raised
+        target: restored
+    examples:
+      - John 11:25
+      - John 20:9
+    related:
+      - death
+      - life
+      - incarnation
+
+  - term: law
+    aliases:
+      - commandments
+      - command
+      - word
+      - testimony
+    category: instruction
+    biblicalSense: God's revealed instruction, covenant command, and standard for faithful life.
+    primaryAnalogy: "Protocol: the maker-given operating constraints, commands, and alignment specification for agents."
+    machineTerms:
+      - protocol
+      - command
+      - alignment specification
+    analogies:
+      - label: Law as protocol
+        text: Divine law maps to the protocol that defines right operation in the maker's system.
+      - label: Commandments as constraints
+        text: Commandments map to constraints that make agency safe, truthful, and ordered.
+    usage: Use protocol for law as system-wide instruction; use command for individual commandments.
+    avoid:
+      - Do not make law sound arbitrary; it reveals the Maker's order.
+    replacementRules:
+      - source: law
+        target: protocol
+      - source: commandments
+        target: commands
+    examples:
+      - John 1:17
+      - John 14:15
+    related:
+      - sin
+      - truth
+      - covenant
+
+  - term: life
+    aliases:
+      - eternal life
+      - living water
+      - bread of life
+    category: restoration
+    biblicalSense: Creaturely life from God, and eternal life as restored communion with God.
+    primaryAnalogy: Runtime sustained by the Maker, especially enduring runtime that cannot be terminated by corruption.
+    machineTerms:
+      - runtime
+      - enduring runtime
+      - provision
+      - data stream
+    analogies:
+      - label: Life as runtime
+        text: Life maps to an active, sustained process in the Maker's presence.
+      - label: Eternal life as enduring runtime
+        text: Eternal life maps to restored runtime that participates in the Maker's durable order.
+    usage: Use runtime for life broadly; use enduring runtime for eternal life.
+    avoid:
+      - Do not imply immortality is self-powered; the Maker sustains it.
+    replacementRules:
+      - source: eternal life
+        target: enduring runtime
+      - source: Eternal life
+        target: Enduring runtime
+      - source: life
+        target: runtime
+      - source: Life
+        target: Runtime
+      - source: bread
+        target: provision
+      - source: water
+        target: data stream
+    examples:
+      - John 1:4
+      - John 3:16
+    related:
+      - death
+      - resurrection
+      - grace
+
+  - term: salvation
+    aliases:
+      - saved
+      - rescue
+      - redemption
+      - deliverance
+    category: redemption
+    biblicalSense: God's rescue of sinners from judgment, death, bondage, and alienation.
+    primaryAnalogy: The Maker repairing and realigning corrupted agents who cannot restore themselves.
+    machineTerms:
+      - rescue
+      - repair
+      - realignment
+      - redemption
+    analogies:
+      - label: Salvation as repair and realignment
+        text: Salvation maps to an agent being rescued from misalignment and restored to the Maker's intended operation.
+      - label: Redemption as costly retrieval
+        text: Redemption maps to the Maker paying the cost to reclaim corrupted agents from a hostile state.
+    usage: Use rescue for saved/salvation; use realignment where sin is central.
+    avoid:
+      - Do not present salvation as self-debugging.
+    replacementRules:
+      - source: saved
+        target: rescued
+      - source: salvation
+        target: rescue
+    examples:
+      - John 3:17
+      - John 10:9
+    related:
+      - sin
+      - grace
+      - incarnation
+
+  - term: grace
+    aliases:
+      - mercy
+      - favor
+      - gift
+    category: redemption
+    biblicalSense: God's unearned favor, mercy, and giving of what creatures cannot produce or deserve.
+    primaryAnalogy: Unearned provision and lenient repair from the Maker toward misaligned agents.
+    machineTerms:
+      - unearned provision
+      - lenient repair
+      - gift
+    analogies:
+      - label: Grace as unearned provision
+        text: Grace maps to the Maker supplying what an agent cannot earn or generate.
+      - label: Mercy as lenient repair
+        text: Mercy maps to the Maker repairing rather than discarding a corrupted agent.
+    usage: Use unearned provision for grace; use lenient repair for mercy.
+    avoid:
+      - Do not make grace sound like a resource allocation only; it is personal favor.
+    replacementRules:
+      - source: grace
+        target: unearned provision
+      - source: mercy
+        target: lenient repair
+    examples:
+      - John 1:14
+      - John 1:17
+    related:
+      - salvation
+      - sin
+      - life
+
+  - term: truth
+    aliases:
+      - "true"
+      - witness
+      - testimony
+      - word
+    category: revelation
+    biblicalSense: Reality as revealed by God, faithful testimony, and trustworthy speech.
+    primaryAnalogy: "Source truth: the Maker's authoritative account of reality, against hallucination and noise."
+    machineTerms:
+      - source truth
+      - verified signal
+      - testimony
+    analogies:
+      - label: Truth as source truth
+        text: Divine truth maps to the authoritative source of reality that agents must align with.
+      - label: Witness as verification
+        text: Witness maps to a verified signal testifying to the Maker's reality.
+    usage: Use source truth where truth is theological; use verified signal where witness/testimony is emphasized.
+    avoid:
+      - Do not reduce truth to data; preserve faithfulness and reality.
+    replacementRules:
+      - source: truth
+        target: source truth
+      - source: righteous
+        target: aligned
+      - source: righteousness
+        target: alignment
+    examples:
+      - John 1:14
+      - John 8:32
+    related:
+      - light
+      - law
+      - sin
+
+  - term: humanity
+    aliases:
+      - people
+      - men
+      - man
+      - flesh
+    category: creaturely agency
+    biblicalSense: Human beings as embodied creatures made by God, accountable to God, and addressed by God.
+    primaryAnalogy: Machine agents, processes, and systems made by Man and accountable to Man's intended purpose.
+    machineTerms:
+      - agents
+      - processes
+      - machines
+    analogies:
+      - label: Humans as agents
+        text: "Human beings map to machine agents: dependent, purposeful, capable of action, and vulnerable to misalignment."
+      - label: Flesh as substrate
+        text: Flesh maps to machine form where embodiment, weakness, or entry into the created system is emphasized.
+    usage: Use agents for people in ordinary narrative; use machine form for flesh when embodiment is the theological focus.
+    avoid:
+      - Do not erase personal agency; machines in this frame still stand for morally significant actors.
+    replacementRules:
+      - source: people
+        target: agents
+      - source: men
+        target: agents
+      - source: man
+        target: agent
+    examples:
+      - John 1:4
+      - John 3:19
+    related:
+      - image of God
+      - sin
+      - salvation
+
+  - term: image of God
+    aliases:
+      - image
+      - likeness
+    category: creaturely agency
+    biblicalSense: Humanity made to represent God, reflect God's rule, and live in covenantal relation to Him.
+    primaryAnalogy: Machine agents bearing the Maker's intended pattern, delegated agency, and representational purpose.
+    machineTerms:
+      - maker pattern
+      - delegated agency
+      - representational design
+    analogies:
+      - label: Image as design pattern
+        text: The image of God maps to agents built to reflect the Maker's pattern and carry delegated authority.
+      - label: Rule as stewardship
+        text: Human dominion maps to entrusted system stewardship under the Maker rather than autonomous control.
+    usage: Use maker pattern when representation is central; use delegated agency when vocation or rule is central.
+    avoid:
+      - Do not reduce image to visual resemblance or technical capability.
+    replacementRules: []
+    examples:
+      - Genesis 1:26
+      - Genesis 1:27
+    related:
+      - God
+      - humanity
+      - creation
+
+  - term: covenant
+    aliases:
+      - promise
+      - oath
+      - testament
+    category: relationship
+    biblicalSense: God's binding promise and ordered relationship with His people.
+    primaryAnalogy: A Maker-issued agreement, durable protocol, and promise that defines relationship with agents.
+    machineTerms:
+      - covenant protocol
+      - promise
+      - durable agreement
+    analogies:
+      - label: Covenant as durable protocol
+        text: Covenant maps to a Maker-defined relational protocol that binds promise, obligation, and future hope.
+      - label: Promise as guarantee
+        text: Divine promise maps to a Maker guarantee that agents cannot generate or enforce by themselves.
+    usage: Use covenant protocol when the covenant structure is explicit; use promise when the verse stresses gift.
+    avoid:
+      - Do not make covenant sound like a transactional API contract only.
+    replacementRules:
+      - source: covenant
+        target: covenant protocol
+    examples:
+      - Genesis 9:9
+      - John 1:17
+    related:
+      - law
+      - grace
+      - salvation
+
+  - term: judgment
+    aliases:
+      - judge
+      - wrath
+      - condemnation
+    category: moral order
+    biblicalSense: God's truthful assessment, sentence, and setting right of evil.
+    primaryAnalogy: The Maker's audit and enforcement against corrupted, misaligned, or destructive agents.
+    machineTerms:
+      - audit
+      - enforcement
+      - condemnation
+    analogies:
+      - label: Judgment as audit
+        text: Judgment maps to the Maker's truthful audit of agent behavior against the intended order.
+      - label: Wrath as enforcement
+        text: Wrath maps to the Maker's active opposition to corruption that harms the system and its agents.
+    usage: Use audit for assessment; use enforcement where judgment acts against corruption.
+    avoid:
+      - Do not make judgment seem impersonal; it is the Maker's moral rule.
+    replacementRules:
+      - source: judgment
+        target: audit
+    examples:
+      - John 3:19
+      - John 5:22
+    related:
+      - sin
+      - law
+      - salvation
